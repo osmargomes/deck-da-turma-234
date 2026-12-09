@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06172d"/><stop offset="1" stop-color="#123f68"/></linearGradient>
+ <linearGradient id="crystal" x2=".8" y2="1"><stop stop-color="#e7fbff"/><stop offset=".35" stop-color="#54d8ff"/><stop offset="1" stop-color="#0754ad"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#8f5a16"/><stop offset=".5" stop-color="#ffe4a0"/><stop offset="1" stop-color="#b77a28"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="94" fill="url(#bg)"/>
+<rect x="45" y="34" width="422" height="444" rx="44" fill="#081b33" stroke="url(#gold)" stroke-width="13"/>
+<path d="M90 104 Q256 38 422 104 L422 386 Q256 470 90 386Z" fill="#0b2a4d" stroke="#337ba5" stroke-width="4"/>
+<path d="M256 96 312 157 294 224 256 253 218 224 200 157Z" fill="url(#crystal)" stroke="#baf4ff" stroke-width="7" filter="url(#glow)"/>
+<path d="M176 170 211 209 188 296 120 326 105 252Z M336 170 301 209 324 296 392 326 407 252Z" fill="#1764a5" stroke="#7fe6ff" stroke-width="8"/>
+<path d="M160 300 211 252 256 280 301 252 352 300 331 378 256 414 181 378Z" fill="url(#crystal)" stroke="#a7edff" stroke-width="8"/>
+<path d="M216 318 256 286 296 318 284 368 256 389 228 368Z" fill="#0e4a8d" stroke="#d0fbff" stroke-width="7"/>
+<path d="M137 360 197 333 220 388 181 432 127 416Z M375 360 315 333 292 388 331 432 385 416Z" fill="#14528e" stroke="#67d8ff" stroke-width="8"/>
+<path d="M333 345 420 252 446 273 358 376Z" fill="#d7f8ff" stroke="#62d7ff" stroke-width="8"/>
+<path d="M411 249 453 226 442 280Z" fill="url(#gold)"/>
+<path d="M58 256 Q15 188 93 129 M454 255 Q497 188 419 129" fill="none" stroke="#39cfff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+<path d="M256 25 275 56 256 87 237 56Z M256 425 275 456 256 487 237 456Z" fill="#21bff4" stroke="url(#gold)" stroke-width="7"/>
+</svg>
