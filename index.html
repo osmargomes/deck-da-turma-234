@@ -41,5 +41,15 @@
   </section>
 </main>
 <footer>Deck da Turma 234 - Gerador Visual · Projeto educacional</footer>
+<script>
+  // Remove um separador literal "\\n" caso ele tenha sido inserido como texto no HTML.
+  document.querySelectorAll("main").forEach(main => {
+    Array.from(main.childNodes).forEach(node => {
+      if (node.nodeType === Node.TEXT_NODE && node.textContent.trim() === "\\n") {
+        node.remove();
+      }
+    });
+  });
+</script>
 </body>
 </html>
