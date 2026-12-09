@@ -1,4 +1,5 @@
 name: Publish website to GitHub Pages
+# A fresh push creates a clean Pages artifact for deployment.
 
 on:
   push:
